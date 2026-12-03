@@ -1,0 +1,13 @@
+torch
+torchvision
+timm
+segmentation-models-pytorch
+scikit-image
+scikit-learn
+streamlit
+pandas
+numpy
+pillow
+matplotlib
+kagglehub
+streamlit-image-coordinates

@@ -1,0 +1,2 @@
+model,test_dice,test_iou,train_min
+U-Net (resnet34),0.7860392516767475,0.6850124882980132,2.3

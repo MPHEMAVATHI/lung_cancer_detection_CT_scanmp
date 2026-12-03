@@ -1,0 +1,2 @@
+model,params_M,train_min,accuracy,precision_macro,recall_macro,f1_macro
+convnext_tiny,27.82,2.1,0.6825396825396826,0.7504988617520587,0.7066857298474946,0.6998694418517466

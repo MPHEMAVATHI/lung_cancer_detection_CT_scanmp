@@ -1,0 +1,6 @@
+venv/
+lung_cancer_project/weights/
+seg_cache/
+__pycache__/
+.DS_Store
+.ipynb_checkpoints/
